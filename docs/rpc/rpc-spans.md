@@ -79,14 +79,8 @@ response streams until they are closed or terminated.
 If a transient issue happened and was retried within this RPC, the corresponding
 span SHOULD cover the duration of the logical call with all retries.
 
-**Span name:** refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
-
-**Span kind** MUST be `CLIENT`.
-
-**Span status**: refer to the [Recording Errors](/docs/general/recording-errors.md)
-document for details on how to record span status.
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
+Refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
 
 **Requirement Level:** `Recommended`
 
@@ -241,14 +235,8 @@ or the RPC is terminated due to an error or cancellation.
 For streaming RPCs, the span SHOULD cover the full lifetime of the request
 and/or response streams until they are closed or terminated.
 
-**Span name:** refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
-
-**Span kind** MUST be `SERVER`.
-
-**Span status**: refer to the [Recording Errors](/docs/general/recording-errors.md)
-document for details on how to record span status.
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
+Refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
 
 **Requirement Level:** `Recommended`
 

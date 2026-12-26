@@ -17,13 +17,7 @@ span_refinements:
     ref: rpc.client.call
     stability: development
     brief: This span represents an outgoing Remote Procedure Call (RPC).
-    note: |
-      **Span name:** refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
-
-      **Span kind** MUST be `CLIENT`.
-
-      **Span status**: refer to the [Recording Errors](/docs/general/recording-errors.md)
-      document for details on how to record span status.
+    note: ""
     attributes:
       - ref_group: rpc.connect_rpc.attributes.common
       - ref: rpc.status_code
@@ -123,13 +117,7 @@ span_refinements:
     ref: rpc.server.call
     stability: development
     brief: This span represents an incoming Remote Procedure Call (RPC).
-    note: |
-      **Span name:** refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
-
-      **Span kind** MUST be `SERVER`.
-
-      **Span status**: refer to the [Recording Errors](/docs/general/recording-errors.md)
-      document for details on how to record span status.
+    note: ""
     attributes:
       - ref_group: rpc.connect_rpc.attributes.common
       - ref: rpc.status_code

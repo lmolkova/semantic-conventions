@@ -30,15 +30,8 @@ The Semantic Conventions for [Connect](https://connectrpc.com/) extend and overr
 
 This span represents an outgoing Remote Procedure Call (RPC).
 
-**Span name:** refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
-
-**Span kind** MUST be `CLIENT`.
-
-**Span status**: refer to the [Recording Errors](/docs/general/recording-errors.md)
-document for details on how to record span status.
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-connectrpc.client.call
+Refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
 
 **Requirement Level:** `Recommended`
 
@@ -197,15 +190,8 @@ and SHOULD be provided **at span creation time** (if provided at all):
 
 This span represents an incoming Remote Procedure Call (RPC).
 
-**Span name:** refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
-
-**Span kind** MUST be `SERVER`.
-
-**Span status**: refer to the [Recording Errors](/docs/general/recording-errors.md)
-document for details on how to record span status.
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-connectrpc.server.call
+Refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
 
 **Requirement Level:** `Recommended`
 

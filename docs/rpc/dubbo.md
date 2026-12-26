@@ -32,16 +32,10 @@ The Semantic Conventions for [Apache Dubbo](https://dubbo.apache.org/) extend an
 
 This span represents an outgoing Remote Procedure Call (RPC).
 
-**Span name:** refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
-
-**Span kind** MUST be `CLIENT`.
-
-**Span status** Refer to the [Recording Errors](/docs/general/recording-errors.md)
-document for details on how to record span status. See also `rpc.status_code` attribute
-for the details on which values classify as errors.
+See `rpc.status_code` attribute for details on which values classify as errors.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-dubbo.client.call
+Refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
 
 **Requirement Level:** `Recommended`
 
@@ -239,16 +233,10 @@ and SHOULD be provided **at span creation time** (if provided at all):
 
 This span represents an incoming Remote Procedure Call (RPC).
 
-**Span name:** refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
-
-**Span kind** MUST be `SERVER`.
-
-**Span status** Refer to the [Recording Errors](/docs/general/recording-errors.md)
-document for details on how to record span status. See also `rpc.status_code` attribute
-for the details on which values classify as errors.
+See `rpc.status_code` attribute for details on which values classify as errors.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-dubbo.server.call
+Refer to the [Span Name](/docs/rpc/rpc-spans.md#name) section.
 
 **Requirement Level:** `Recommended`
 
