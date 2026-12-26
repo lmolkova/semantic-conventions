@@ -12,7 +12,7 @@ Flag issues below with a short rationale and a doc link.
 
 ## Keep signal details in YAML
 
-Content between `<!-- semconv ... -->` and `<!-- endsemconv -->` is generated from
+Content between `<!-- weaver ... -->` and `<!-- endweaver -->` is generated from
 `model/**/*.yaml`. Don't flag issues inside these blocks, but review their
 consistency with the surrounding free-form prose. Anything that belongs to a
 specific attribute, metric, span, event, or entity definition should live in the

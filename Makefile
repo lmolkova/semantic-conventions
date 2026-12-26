@@ -181,18 +181,22 @@ yamllint:
 	yamllint .
 
 # Generate markdown tables from YAML definitions
-# TODO(#3808): re-add `--future` once the markdown templates are switched to v2.
 .PHONY: table-generation
 table-generation:
 	$(DOCKER_RUN) --rm \
 		$(DOCKER_USER_IS_HOST_USER_ARG) \
-		--mount 'type=bind,source=$(PWD)/templates,target=/home/weaver/templates,readonly' \
+		--env USER=weaver \
+		--env HOME=/home/weaver \
+		-v $(shell mktemp -d):/home/weaver/.weaver \
 		--mount 'type=bind,source=$(PWD)/model,target=/home/weaver/source,readonly' \
+		--mount 'type=bind,source=$(PWD)/.weaver.toml,target=/home/weaver/.weaver.toml,readonly' \
+		--mount 'type=bind,source=$(PWD)/templates/registry/registry-params.yaml,target=/home/weaver/registry-params.yaml,readonly' \
 		--mount 'type=bind,source=$(PWD)/docs,target=/home/weaver/target' \
 		$(WEAVER_CONTAINER) registry update-markdown \
+		--v2 \
 		--registry=/home/weaver/source \
-		--param registry_base_url=/docs/registry \
-		--templates=/home/weaver/templates \
+		--templates="$(WEAVER_PACKAGES_REPO)[templates/docs]" \
+		--params=/home/weaver/registry-params.yaml \
 		--target=markdown \
 		/home/weaver/target
 
@@ -243,18 +247,22 @@ registry-generation:
 		  /home/weaver/target/registry/
 
 # Check if current markdown tables differ from the ones that would be generated from YAML definitions (weaver).
-# TODO(#3808): re-add `--future` once the markdown templates are switched to v2.
 .PHONY: table-check
 table-check:
 	$(DOCKER_RUN) --rm \
-     	$(DOCKER_USER_IS_HOST_USER_ARG) \
-		--mount 'type=bind,source=$(PWD)/templates,target=/home/weaver/templates,readonly' \
+		$(DOCKER_USER_IS_HOST_USER_ARG) \
+		--env USER=weaver \
+		--env HOME=/home/weaver \
+		-v $(shell mktemp -d):/home/weaver/.weaver \
 		--mount 'type=bind,source=$(PWD)/model,target=/home/weaver/source,readonly' \
+		--mount 'type=bind,source=$(PWD)/.weaver.toml,target=/home/weaver/.weaver.toml,readonly' \
+		--mount 'type=bind,source=$(PWD)/templates/registry/registry-params.yaml,target=/home/weaver/registry-params.yaml,readonly' \
 		--mount 'type=bind,source=$(PWD)/docs,target=/home/weaver/target,readonly' \
 		$(WEAVER_CONTAINER) registry update-markdown \
+		--v2 \
 		--registry=/home/weaver/source \
-		--param registry_base_url=/docs/registry \
-		--templates=/home/weaver/templates \
+		--templates="$(WEAVER_PACKAGES_REPO)[templates/docs]" \
+		--params=/home/weaver/registry-params.yaml \
 		--target=markdown \
 		--dry-run=true \
 		/home/weaver/target
