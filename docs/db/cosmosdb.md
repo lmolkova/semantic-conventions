@@ -35,8 +35,6 @@ Cosmos DB instrumentations include call-level spans that represent logical datab
 Additional spans representing network calls may also be created depending on the connection mode (Gateway or Direct).
 Semantic conventions described in this document apply to the call-level spans only.
 
-**Span name** SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name)
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
 SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name)
 

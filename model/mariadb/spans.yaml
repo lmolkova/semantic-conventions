@@ -6,8 +6,7 @@ span_refinements:
     stability: stable
     brief: >
       Spans representing calls to MariaDB adhere to the general [Semantic Conventions for Database Client Spans](/docs/db/README.md).
-    note: >
-      **Span name** SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name)
+    note: ""
     attributes:
       - unref: network.peer.address
       - unref: network.peer.port

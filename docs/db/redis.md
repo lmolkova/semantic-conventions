@@ -19,10 +19,6 @@ The Semantic Conventions for [Redis](https://redis.com/) extend and override the
 
 Spans representing calls to Redis adhere to the general [Semantic Conventions for Database Client Spans](/docs/db/database-spans.md).
 
-**Span name** SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name)
-except that `db.namespace` SHOULD NOT be used in the span name since it is a numeric value that ends up
-looking confusing.
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
 SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name) except that `db.namespace` SHOULD NOT be used in the span name since it is a numeric value that ends up looking confusing.
 

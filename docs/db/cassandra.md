@@ -26,8 +26,6 @@ The Semantic Conventions for [Cassandra](https://cassandra.apache.org/) extend a
 
 Spans representing calls to a Cassandra database adhere to the general [Semantic Conventions for Database Client Spans](/docs/db/database-spans.md).
 
-**Span name** SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name)
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
 SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name)
 

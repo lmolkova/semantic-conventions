@@ -17,8 +17,6 @@ linkTitle: SQL
 
 The SQL databases Semantic Conventions describes how common [Database Semantic Conventions](/docs/db/database-spans.md) apply to SQL databases.
 
-**Span name** SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name)
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
 SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name)
 

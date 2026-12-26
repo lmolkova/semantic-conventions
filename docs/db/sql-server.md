@@ -28,8 +28,6 @@ The Semantic Conventions for *Microsoft SQL Server* extend and override the [Dat
 
 Spans representing calls to Microsoft SQL Server adhere to the general [Semantic Conventions for Database Client Spans](database-spans.md).
 
-**Span name** SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name)
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
 SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name)
 

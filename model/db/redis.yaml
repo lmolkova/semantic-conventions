@@ -11,10 +11,7 @@ span_refinements:
         SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name)
         except that `db.namespace` SHOULD NOT be used in the span name since it is a numeric value that ends up
         looking confusing.
-    note: |
-      **Span name** SHOULD follow the general [database span name convention](/docs/db/database-spans.md#name)
-      except that `db.namespace` SHOULD NOT be used in the span name since it is a numeric value that ends up
-      looking confusing.
+    note: ""
     attributes:
       - unref: db.collection.name
       - unref: db.query.summary
