@@ -142,13 +142,10 @@ There are two ways HTTP client spans can be implemented in an instrumentation:
    In this case, the `url.full` MUST be the absolute URL that was originally requested, before any HTTP-redirects that may happen when executing the request.
    If the client follows redirects and records `network.peer.address`, the value SHOULD be the address of the last contacted network peer.
 
-**Span name:** refer to the [Span Name](/docs/http/http-spans.md#name) section.
-
-**Span kind** MUST be `CLIENT`.
-
-**Span status:** refer to the [Span Status](/docs/http/http-spans.md#status) section.
+Refer to the [Span Status](/docs/http/http-spans.md#status) section for details on setting span status.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
+Refer to the [Span Name](/docs/http/http-spans.md#name) section.
 
 **Requirement Level:** `Recommended`
 
@@ -540,13 +537,10 @@ Application developers MAY overwrite potentially inaccurate values of `server.*`
 
 This span represents an inbound HTTP request.
 
-**Span name:** refer to the [Span Name](/docs/http/http-spans.md#name) section.
-
-**Span kind** MUST be `SERVER`.
-
-**Span status:** refer to the [Span Status](/docs/http/http-spans.md#status) section.
+Refer to the [Span Status](/docs/http/http-spans.md#status) section for details on setting span status.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
+Refer to the [Span Name](/docs/http/http-spans.md#name) section.
 
 **Requirement Level:** `Recommended`
 
