@@ -35,16 +35,13 @@ This span describes a CI/CD pipeline run.
 
 For all pipeline runs, a span with kind `SERVER` SHOULD be created corresponding to the execution of the pipeline run.
 
-**Span name** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-
+**Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
 The span name SHOULD be `{action} {pipeline}` if there is a (low-cardinality) pipeline name available.
 If the pipeline name is not available or is likely to have high cardinality, then the span name SHOULD be `{action}`.
 
 The `{action}` SHOULD be the [`cicd.pipeline.action.name`](/docs/registry/cicd/README.md#cicd.pipeline.action.name).
 
 The `{pipeline}` SHOULD be the [`cicd.pipeline.name`](/docs/registry/cicd/README.md#cicd.pipeline.name).
-
-**Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
 
 **Requirement Level:** `Recommended`
 

@@ -72,13 +72,9 @@ This span represents AWS Lambda invocation.
 
 Consider setting other attributes of the [`faas` resource][faasres].
 
-**Span name** MUST be set to the function name from the Lambda `Context`
-unless stated otherwise.
-
-**Span kind** MUST be `SERVER` unless stated otherwise.
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-Span name SHOULD be set to the function name being executed, see [Function name](/docs/faas/faas-spans.md#function-name).
+MUST be set to the function name from the Lambda `Context`
+unless stated otherwise.
 
 **Requirement Level:** `Recommended`
 

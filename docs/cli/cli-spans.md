@@ -21,14 +21,12 @@ This document defines semantic conventions to apply when instrumenting CLI progr
 
 This span describes CLI (Command Line Interfaces) program execution from a callee perspective.
 
-**Span name** SHOULD be set to {process.executable.name}.
-Instrumentations that have additional context about executed commands MAY use
-a different low-cardinality span name format and SHOULD document it.
-
-**Span status** SHOULD follow the [Recording Errors](/docs/general/recording-errors.md) document.
 An Error is defined as when the `{process.exit.code}` attribute is not 0.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
+SHOULD be set to `{process.executable.name}`.
+Instrumentations that have additional context about executed commands MAY use
+a different low-cardinality span name format and SHOULD document it.
 
 **Requirement Level:** `Recommended`
 
@@ -88,14 +86,12 @@ it's RECOMMENDED to:
 
 This span describes CLI (Command Line Interfaces) program execution from a caller perspective.
 
-**Span name** SHOULD be set to {process.executable.name}.
-Instrumentations that have additional context about executed commands MAY use
-a different low-cardinality span name format and SHOULD document it.
-
-**Span status** SHOULD follow the [Recording Errors](/docs/general/recording-errors.md) document.
 An Error is defined as when the `{process.exit.code}` attribute is not 0.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
+SHOULD be set to `{process.executable.name}`.
+Instrumentations that have additional context about executed commands MAY use
+a different low-cardinality span name format and SHOULD document it.
 
 **Requirement Level:** `Recommended`
 

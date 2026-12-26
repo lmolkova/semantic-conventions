@@ -15,7 +15,8 @@ linkTitle: GraphQL server
 
 This span represents an incoming operation on a GraphQL server implementation.
 
-**Span name** SHOULD be of the format `{graphql.operation.type}` provided
+**Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
+SHOULD be of the format `{graphql.operation.type}` provided
 `graphql.operation.type` is available. If `graphql.operation.type` is not available,
 the span SHOULD be named `GraphQL Operation`.
 
@@ -27,8 +28,6 @@ the span SHOULD be named `GraphQL Operation`.
 > Instrumentation MAY provide a configuration option to enable a more descriptive
 > span name following `{graphql.operation.type} {graphql.operation.name}` format
 > when `graphql.operation.name` is available.
-
-**Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
 
 **Requirement Level:** `Recommended`
 

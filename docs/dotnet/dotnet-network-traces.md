@@ -83,9 +83,8 @@ The time it takes to get a connection from the pool is also reported by the
 Corresponding `Activity.OperationName` is `Experimental.System.Net.Http.Connections.WaitForConnection`, `ActivitySource` name - `Experimental.System.Net.Http`.
 Added in .NET 9.
 
-**Span name** SHOULD be `HTTP wait_for_connection {server.address}:{server.port}`.
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
+SHOULD be `HTTP wait_for_connection {server.address}:{server.port}`.
 
 **Requirement Level:** `Recommended`
 
@@ -126,9 +125,8 @@ I.e., each request is linked to the connection that served this request.
 Corresponding `Activity.OperationName` is `Experimental.System.Net.Http.Connections.ConnectionSetup`, `ActivitySource` name - `Experimental.System.Net.Http.Connections`.
 Added in .NET 9.
 
-**Span name** SHOULD be `HTTP connection_setup {server.address}:{server.port}`.
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
+SHOULD be `HTTP connection_setup {server.address}:{server.port}`.
 
 **Requirement Level:** `Recommended`
 
@@ -179,10 +177,9 @@ DNS lookup duration is also reported by [`dns.lookup.duration` metric](/docs/dot
 Corresponding `Activity.OperationName` is `Experimental.System.Net.NameResolution.DnsLookup`, `ActivitySource` name - `Experimental.System.Net.NameResolution`.
 Added in .NET 9.
 
-**Span name** SHOULD be `DNS lookup {dns.question.name}` for DNS lookup (IP addresses from hostname)
-and `DNS reverse lookup {dns.question.name}` for reverse lookup (hostnames from IP address).
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
+SHOULD be `DNS lookup {dns.question.name}` for DNS lookup (IP addresses from hostname)
+and `DNS reverse lookup {dns.question.name}` for reverse lookup (hostnames from IP address).
 
 **Requirement Level:** `Recommended`
 
@@ -230,11 +227,10 @@ When *socket connect* span is reported along with *HTTP connection setup* span, 
 Corresponding `Activity.OperationName` is `Experimental.System.Net.Sockets.Connect`, `ActivitySource` name - `Experimental.System.Net.Sockets`.
 Added in .NET 9.
 
-**Span name** SHOULD be `socket connect {network.peer.address}:{network.peer.port}` when socket address family has a
+**Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
+SHOULD be `socket connect {network.peer.address}:{network.peer.port}` when socket address family has a
 notion of port and `socket connect {network.peer.address}`
 otherwise.
-
-**Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
 
 **Requirement Level:** `Recommended`
 
@@ -379,12 +375,9 @@ When *TLS* span is reported for client-side authentication along with *HTTP conn
 Corresponding `Activity.OperationName` is `Experimental.System.Net.Security.TlsHandshake`, `ActivitySource` name - `Experimental.System.Net.Security`.
 Added in .NET 9.
 
-**Span name** SHOULD be `TLS client handshake {server.address}` when authenticating on the client
-side and `TLS server handshake` when authenticating the server.
-
-**Span kind** SHOULD be `INTERNAL` in both cases.
-
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
+SHOULD be `TLS client handshake {server.address}` when authenticating on the client
+side and `TLS server handshake` when authenticating the server.
 
 **Requirement Level:** `Recommended`
 

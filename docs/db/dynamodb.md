@@ -47,7 +47,10 @@ This span represents a `DynamoDB.BatchGetItem` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.batchgetitem
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
@@ -102,7 +105,10 @@ This span represents a `DynamoDB.BatchWriteItem` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.batchwriteitem
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
@@ -158,7 +164,10 @@ This span represents a `DynamoDB.CreateTable` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.createtable
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
@@ -218,7 +227,10 @@ This span represents a `DynamoDB.DeleteItem` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.deleteitem
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
@@ -274,7 +286,10 @@ This span represents a `DynamoDB.DeleteTable` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.deletetable
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
@@ -328,7 +343,10 @@ This span represents a `DynamoDB.DescribeTable` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.describetable
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
@@ -382,7 +400,10 @@ This span represents a `DynamoDB.GetItem` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.getitem
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
@@ -439,7 +460,10 @@ This span represents a `DynamoDB.ListTables` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.listtables
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
@@ -495,7 +519,10 @@ This span represents a `DynamoDB.PutItem` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.putitem
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
@@ -551,7 +578,10 @@ This span represents a `DynamoDB.Query` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.query
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
@@ -613,7 +643,10 @@ This span represents a `DynamoDB.Scan` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.scan
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
@@ -678,7 +711,10 @@ This span represents a `DynamoDB.UpdateItem` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.updateitem
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
@@ -734,7 +770,10 @@ This span represents a `DynamoDB.UpdateTable` call.
 `db.system.name` MUST be set to `"aws.dynamodb"` and SHOULD be provided **at span creation time**.
 
 **Span name:** MUST follow the overall [guidelines for span names](https://opentelemetry.io/docs/specs/otel/trace/api/#span).
-aws.dynamodb.client.updatetable
+MUST be of the format `Service.Operation` as per the
+AWS HTTP API, e.g., `DynamoDB.GetItem`, `S3.ListBuckets`. This is
+equivalent to concatenating `rpc.service` and `rpc.method` with `.` and
+consistent with the naming guidelines for RPC client spans.
 
 **Requirement Level:** `Recommended`
 
